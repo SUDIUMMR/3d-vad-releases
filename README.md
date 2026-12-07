@@ -33,7 +33,7 @@ EXE には **AMENOMI Works** の名前でデジタル署名をしていますが
 3D-VaD は GNU General Public License v3.0 or later（GPL-3.0-or-later）です。zip の中の `LICENSE.txt` が本体の、
 `THIRD_PARTY_LICENSES.txt` が同梱部品のライセンスです。
 
-- 3D-VaD のソース: https://github.com/SUDIUMMR/3D-viewer-and-designer
+- 3D-VaD のソース: 各リリースに `3D-VaD-<版>-source.zip` を添付（その版の EXE と同じ内容のソース一式）
 - 同梱している Gmsh（GPL-2.0-or-later）のソース: 各リリースに `gmsh-<版>-source.tgz` を添付
 
 ## 動作環境
