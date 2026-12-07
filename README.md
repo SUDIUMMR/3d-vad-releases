@@ -28,6 +28,14 @@ EXE には **AMENOMI Works** の名前でデジタル署名をしていますが
 
 `AMENOMI-Works.cer` は見比べるための公開用の証明書です。信頼されたルート証明機関へ入れる必要はありません。
 
+## ライセンス・ソース
+
+3D-VaD は GNU General Public License v3.0 or later（GPL-3.0-or-later）です。zip の中の `LICENSE.txt` が本体の、
+`THIRD_PARTY_LICENSES.txt` が同梱部品のライセンスです。
+
+- 3D-VaD のソース: https://github.com/SUDIUMMR/3D-viewer-and-designer
+- 同梱している Gmsh（GPL-2.0-or-later）のソース: 各リリースに `gmsh-<版>-source.tgz` を添付
+
 ## 動作環境
 
 Windows 10 / 11（64bit）。画面の表示に WebGL が使える最近のブラウザ（Edge / Chrome / Firefox）。
